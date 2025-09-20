@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "ciudad": "Barranquilla",
+    "nombre": "Vice depa",
+    "categoria": "Apartamento",
+    "precio_actual": 321000,
+    "precio_anterior": 435141,
+    "area": "120m²",
+    "habitaciones": 2,
+    "baños": 2,
+    "parqueaderos": 1,
+    "imagen": "https://www.vivesco.co/wp-content/uploads/2023/07/1688739455863.jpg",
+    "latitud": 10.9639,
+    "longitud": -74.7964
+  },
+  {
+    "id": 2,
+    "ciudad": "Bogotá",
+    "nombre": "Pinar de la Fontana",
+    "categoria": "Casa",
+    "precio_actual": 255000,
+    "precio_anterior": 315000,
+    "area": "58m²",
+    "habitaciones": 2,
+    "baños": 1,
+    "parqueaderos": 1,
+    "imagen": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344780931.jpg?k=ec432d7da602239c42b1a1521646b773f15771ff86ee7b7bf59f790a6577f2c5&o=&hp=1",
+    "latitud": 4.711,
+    "longitud": -74.0721
+  },
+  {
+    "id": 3,
+    "ciudad": "Jamundí",
+    "nombre": "Tangara",
+    "categoria": "Apartamento",
+    "precio_actual": 350000,
+    "precio_anterior": 400000,
+    "area": "80m²",
+    "habitaciones": 3,
+    "baños": 2,
+    "parqueaderos": 2,
+    "imagen": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTk2ODExMjAyNDAyMjAwNDM1NTQuanBnIiwiZWRpdHMiOnsibm9ybWFsaXNlIjp0cnVlLCJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTAwLCJoZWlnaHQiOjY3NSwiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+    "latitud": 3.263,
+    "longitud": -76.5377
+  },
+  {
+    "id": 4,
+    "ciudad": "Rionegro",
+    "nombre": "Alejandría",
+    "categoria": "Lote",
+    "precio_actual": 190000,
+    "precio_anterior": 240000,
+    "area": "62m²",
+    "habitaciones": 3,
+    "baños": 2,
+    "parqueaderos": 1,
+    "imagen": "https://pics.nuroa.com/hermoso_apartamento_en_los_alpes_con_area_de_94mts_3840000735418650407.jpg",
+    "latitud": 6.1532,
+    "longitud": -75.374
+  }
+]

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal Inmobiliario</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#" class="logo">Portal Inmobiliario</a>
+        <ul>
+          <li><a href="bogotá.html">Bogotá</a></li>
+          <li><a href="barranquilla.html">Barranquilla</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="catalogo-container">
+        <h2>Catálogo de Propiedades</h2>
+        <div id="catalogo">
+          <!-- Primer recuadro con enlace en la imagen -->
+          <div class="card">
+            <a href="barranquilla.html">
+              <img
+                src="https://www.vivesco.co/wp-content/uploads/2023/07/1688739455863.jpg"
+                alt="Apartamento en Barranquilla"
+              />
+            </a>
+            <div class="info">
+              <h4>Apartamento en Barranquilla</h4>
+              <p>Ubicación: Barranquilla</p>
+              <p>Precio: $321,000</p>
+              <button
+                onclick="location.href='barranquilla.html'"
+                class="details-button"
+              >
+                Detalles
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; Daniel Díaz Guevara. mi catálogo de casas para el examen 2</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
